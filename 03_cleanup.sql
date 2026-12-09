@@ -1,0 +1,1 @@
+DROP EXTERNAL TABLE IF EXISTS team22.team22_ext;
